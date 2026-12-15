@@ -1,0 +1,4 @@
+repository "Space shooter 2026-09-02_18-42-16/Space shooter@13469392566416@cloud"
+  path "/"
+    br "/main"
+    co "/main"
